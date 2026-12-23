@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manage the KyleClicks Photography portfolio and community comments.">
+  <title>Site admin — KyleClicks Photography</title>
+  <link rel="icon" type="image/png" href="photos/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-page">
+  <header class="admin-header">
+    <a href="index.html" class="admin-brand"><img src="photos/KyleClicks Glossy Camera Logo.webp" alt="KyleClicks Photography" width="168" height="54"><span>Site admin</span></a>
+    <a class="admin-back" href="index.html">Back to website <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-intro">
+      <p class="section-label">KYLECLICKS / CONTROL ROOM</p>
+      <h1>Manage the<br><em>portfolio.</em></h1>
+      <p>Upload new work and keep the community comments up to date.</p>
+    </section>
+
+    <section class="admin-panel admin-login" data-admin-login>
+      <h2>Admin sign in</h2>
+      <p>Sign in with your administrator email and password. Your session ends when you leave this page.</p>
+      <form data-admin-login-form>
+        <label for="admin-email">Admin email</label>
+        <input id="admin-email" name="email" type="email" autocomplete="email" value="quantumnigma@gmail.com" required>
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="admin-button" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="admin-status" data-admin-login-status role="status" aria-live="polite"></p>
+      <button class="admin-button admin-button--quiet" type="button" data-login-signout hidden>Sign out</button>
+    </section>
+
+    <div class="admin-dashboard" data-admin-dashboard hidden>
+      <div class="admin-dashboard-bar">
+        <p>Signed in as <strong data-admin-email></strong></p>
+        <button class="admin-button admin-button--quiet" type="button" data-admin-signout>Sign out</button>
+      </div>
+
+      <section class="admin-activity" aria-label="Website activity summary">
+        <article class="admin-metric"><span>Community comments</span><strong data-activity-comments>—</strong></article>
+        <article class="admin-metric"><span>Average rating</span><strong><span data-activity-rating>—</span><small> / 5</small></strong></article>
+        <article class="admin-metric"><span>Gallery images</span><strong data-activity-photos>—</strong></article>
+        <article class="admin-activity-feed"><p class="section-label">LIVE ACTIVITY</p><div data-activity-feed aria-live="polite"><p>Activity appears here when records are available.</p></div></article>
+      </section>
+
+      <section class="admin-panel" aria-labelledby="upload-title">
+        <div class="admin-section-heading">
+          <div><p class="section-label">THE COLLECTION</p><h2 id="upload-title">Add a photograph</h2></div>
+        </div>
+        <form class="admin-upload-form" data-photo-form>
+          <label class="admin-file-field" for="photo-file">Photograph <span>JPEG, PNG, WebP, AVIF or GIF · up to 10 MB</span>
+            <input id="photo-file" name="image" type="file" accept="image/jpeg,image/png,image/webp,image/avif,image/gif" required>
+          </label>
+          <div class="admin-form-row">
+            <label for="photo-category">Gallery label<input id="photo-category" name="category" maxlength="50" placeholder="Portraits" required></label>
+            <label for="photo-alt">Image description<input id="photo-alt" name="alt_text" maxlength="200" placeholder="Describe what is shown for screen readers" required></label>
+          </div>
+          <button class="admin-button" type="submit" data-upload-button>Upload photograph <span aria-hidden="true">↗</span></button>
+          <p class="admin-status" data-upload-status role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="admin-panel" aria-labelledby="gallery-title">
+        <div class="admin-section-heading">
+          <div><p class="section-label">THE COLLECTION</p><h2 id="gallery-title">Gallery</h2></div>
+          <button class="admin-button admin-button--quiet" type="button" data-refresh-photos>Refresh</button>
+        </div>
+        <p class="admin-helper">Images uploaded here are stored in your website gallery. Remove an image to delete it from both the gallery and storage.</p>
+        <p class="admin-status" data-photo-status role="status" aria-live="polite"></p>
+        <div class="admin-photo-grid" data-photo-list aria-live="polite"></div>
+      </section>
+
+      <section class="admin-panel" aria-labelledby="comments-title">
+        <div class="admin-section-heading">
+          <div><p class="section-label">THE COMMUNITY</p><h2 id="comments-title">Comments</h2></div>
+          <button class="admin-button admin-button--quiet" type="button" data-refresh-comments>Refresh</button>
+        </div>
+        <p class="admin-helper">All public community posts and their five-star ratings are managed here.</p>
+        <div class="admin-comment-list" data-admin-comments aria-live="polite"></div>
+        <p class="admin-status" data-comments-status role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="comments-config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
