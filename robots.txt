@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kyleclicksphotography.vercel.app/sitemap.xml
