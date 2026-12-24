@@ -3,13 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="KyleClicks Photography — portraits with character, images with intention, and photography that captures more than what is in front of the lens.">
-  <title>KyleClicks Photography</title>
+  <meta name="description" content="Discover KyleClicks Photography. Professional portrait, graduation, family, corporate event and creative photography. Explore the portfolio and enquire about your next photography session.">
+  <meta name="author" content="KyleClicks Photography">
+  <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://kyleclicksphotography.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KyleClicks Photography">
+  <meta property="og:title" content="KyleClicks Photography | Professional Portrait &amp; Event Photographer">
+  <meta property="og:description" content="Discover KyleClicks Photography. Professional portrait, graduation, family, corporate event and creative photography. Explore the portfolio and enquire about your next photography session.">
+  <meta property="og:url" content="https://kyleclicksphotography.vercel.app/">
+  <meta property="og:image" content="https://kyleclicksphotography.vercel.app/photos/HeroImage.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KyleClicks Photography | Professional Portrait &amp; Event Photographer">
+  <meta name="twitter:description" content="Discover KyleClicks Photography. Professional portrait, graduation, family, corporate event and creative photography. Explore the portfolio and enquire about your next photography session.">
+  <meta name="twitter:image" content="https://kyleclicksphotography.vercel.app/photos/HeroImage.webp">
+  <title>KyleClicks Photography | Professional Portrait &amp; Event Photographer</title>
   <link rel="icon" type="image/png" href="photos/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "PhotographyBusiness",
+        "@id": "https://kyleclicksphotography.vercel.app/#business",
+        "name": "KyleClicks Photography",
+        "url": "https://kyleclicksphotography.vercel.app/",
+        "image": "https://kyleclicksphotography.vercel.app/photos/HeroImage.webp",
+        "logo": "https://kyleclicksphotography.vercel.app/photos/KyleClicks%20Glossy%20Camera%20Logo.webp",
+        "telephone": "+263714579862",
+        "sameAs": [
+          "https://www.instagram.com/kyleclicksphotography/",
+          "https://www.facebook.com/KyleClicksPhotography/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kyleclicksphotography.vercel.app/#website",
+        "name": "KyleClicks Photography",
+        "url": "https://kyleclicksphotography.vercel.app/",
+        "publisher": { "@id": "https://kyleclicksphotography.vercel.app/#business" },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="preloader">
@@ -58,7 +100,7 @@
         </div>
       </div>
       <div class="hero-visual parallax-frame" data-parallax>
-        <img src="photos/HeroImage.webp" alt="Photographer wearing a KyleClicks Photography shirt on set">
+        <img src="photos/HeroImage.webp" alt="Photographer wearing a KyleClicks Photography shirt on set" width="640" height="641" fetchpriority="high">
         <span class="hero-index" aria-hidden="true">KC / 01 — BEHIND THE LENS</span>
       </div>
     </section>
@@ -240,7 +282,8 @@
           <fieldset class="comment-rating"><legend>Your experience rating (required)</legend><input type="hidden" name="rating" value="" data-rating-value><div role="group" aria-label="Rate your experience from one to five stars" data-rating-control><button type="button" data-star="1" aria-label="1 star">★</button><button type="button" data-star="2" aria-label="2 stars">★</button><button type="button" data-star="3" aria-label="3 stars">★</button><button type="button" data-star="4" aria-label="4 stars">★</button><button type="button" data-star="5" aria-label="5 stars">★</button></div></fieldset>
           <label class="comment-message">Comment<textarea name="body" rows="4" maxlength="1000" required></textarea></label>
           <div class="comment-submit-row"><small data-comment-count>0 / 1000</small><button class="gallery-cta" type="submit">Post comment <span aria-hidden="true">↗</span></button></div>
-          </form>
+          <p class="comment-notice" data-comment-notice role="status" aria-live="polite">Comments are temporarily unavailable until the secure comment service is configured.</p>
+        </form>
       </section>
     </section>
 
